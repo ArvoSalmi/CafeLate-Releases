@@ -1,32 +1,36 @@
-# CafeLate · Descargas oficiales
+# CafeLate
 
-Reproductor gratuito de música local para Windows y Android. Sin cuentas ni registro; favoritos, listas y preferencias permanecen en tu dispositivo. El código fuente y su historial se mantienen en un repositorio privado separado. Aquí solo se publican paquetes y documentación.
+Reproductor gratuito de música local para **Windows y Android**. Escuchá los archivos guardados en tu dispositivo sin cuentas, registro ni servidor propio.
 
-[Descargar la última versión](https://github.com/ArvoSalmi/CafeLate-Releases/releases/latest) · [Todas las versiones](https://github.com/ArvoSalmi/CafeLate-Releases/releases)
+**[Descargar para Windows](https://github.com/ArvoSalmi/CafeLate-Releases/releases/latest/download/CafeLate-windows-x64-setup.exe)** · **[Descargar para Android](https://github.com/ArvoSalmi/CafeLate-Releases/releases/latest/download/CafeLate-android.apk)**
 
-**[Windows — descargar instalador 0.2.2](https://github.com/ArvoSalmi/CafeLate-Releases/releases/download/v0.2.2/CafeLate-0.2.2-windows-x64-setup.exe)**
+[Windows portátil](https://github.com/ArvoSalmi/CafeLate-Releases/releases/latest/download/CafeLate-windows-x64.zip) · [Última publicación y paquetes](https://github.com/ArvoSalmi/CafeLate-Releases/releases/latest) · [Notas de cambios](CHANGELOG.md)
 
-**[Android — descargar APK 0.2.2](https://github.com/ArvoSalmi/CafeLate-Releases/releases/download/v0.2.2/CafeLate-0.2.2-android.apk)**
+## Versión 0.3.0
+
+Se retira la integración de búsqueda y descarga de YouTube. Se conservan la búsqueda local, biblioteca, reproducción, favoritos, listas, importación de carpetas, personalización y actualizador. Los audios e imágenes guardados con versiones anteriores permanecen en el dispositivo.
 
 ## Instalación
 
-- **Windows x64:** descargar y ejecutar el archivo terminado en `windows-x64-setup.exe`. Instala para el usuario actual y crea el acceso en el menú Inicio. El ZIP es una alternativa portátil: debe extraerse completo antes de ejecutar `cafelate.exe`.
-- **Android 7 o posterior:** instalar el APK y aceptar la confirmación del sistema. Puede ser necesario permitir la instalación desde CafeLate al actualizar.
+- **Windows x64:** ejecutar `CafeLate-windows-x64-setup.exe`. Instala para el usuario actual y crea el acceso en Inicio. El ZIP es una alternativa portátil y debe extraerse completo antes de abrir `cafelate.exe`.
+- **Android 7 o posterior:** instalar `CafeLate-android.apk` y aceptar el instalador del sistema. Si ya tenés 0.2.0 o posterior, instalar encima conserva los datos y la firma; no hace falta desinstalar.
 
-## Actualizaciones desde la app
+## Cómo actualizar
 
-Desde 0.2.2 en Windows y 0.2.0 en Android, Ajustes → Buscar actualizaciones descarga y verifica el paquete correspondiente. Windows cierra y reinicia la app para aplicarlo; Android abre el instalador del sistema, que requiere tu confirmación. No se necesita una cuenta de GitHub. La firma Ed25519 del manifiesto y el SHA-256 verifican procedencia e integridad. No se ejecuta código descargado de una rama.
+Abrir **Ajustes → Buscar actualizaciones**. La app indica si está al día o hay una versión disponible, y permite reintentar ante un error. Descargar y luego instalar requiere tu acción. Se verifican la firma Ed25519 del editor, el tamaño y SHA-256 del paquete.
 
-**Windows 0.2.0 y 0.2.1 tienen un fallo en el inicio de su actualizador.** Cerrar la app e instalar manualmente 0.2.2 o posterior una vez. Abrir la nueva copia desde el menú Inicio; un acceso directo a la carpeta portátil anterior seguirá abriendo la versión antigua. El instalador conserva los datos existentes. No hace falta borrar la biblioteca.
+Windows prepara el reemplazo, cierra y reinicia CafeLate, con respaldo de los archivos de programa. Android verifica la identidad, versión y certificado y solicita confirmación del instalador del sistema. No se requiere una cuenta de GitHub y no se ejecuta código obtenido de `main`.
 
-La antigua 0.1.0 requiere instalar manualmente una versión nueva una vez: su botón solo abría la página de descargas. El APK de depuración 0.1.0 tenía una firma diferente; antes de reinstalar, conservar los datos importantes. Desinstalar elimina los datos y las copias privadas de la app. Los APK desde 0.2.0 usan el mismo certificado permanente.
+**Windows 0.2.0 y 0.2.1:** instalar manualmente la versión vigente una vez para reemplazar su actualizador defectuoso. Después abrir desde Inicio; los accesos a carpetas portátiles antiguas siguen abriendo esas copias.
 
-## Funciones
+**Android 0.1.0 de depuración:** tenía una firma distinta. Conservar los datos importantes antes de una eventual reinstalación: desinstalar elimina los datos y las copias privadas de la app. Los APK desde 0.2.0 mantienen el certificado permanente.
 
-Biblioteca local, favoritos y listas; importación de carpetas con subcarpetas; reproducción aleatoria; selección múltiple y menús contextuales; cinco ambientes animados y seis paletas combinables. La compatibilidad de audio depende del motor y del archivo real.
+## Tu música y tus datos
 
-Búsqueda pública de YouTube y descarga de audio original con miniatura para contenido propio o autorizado. No convierte a MP3 ni elude restricciones; YouTube puede modificar o limitar su disponibilidad. Escuchar archivos locales no necesita internet. La búsqueda, las descargas, las actualizaciones y los enlaces externos sí utilizan conexión.
+Favoritos, listas y preferencias se guardan localmente. En Windows se referencian los archivos elegidos; Android conserva copias privadas de los archivos importados. Las actualizaciones no limpian ni eliminan las descargas de versiones anteriores. Escuchar música local no necesita internet; comprobar y descargar actualizaciones y abrir enlaces externos sí.
 
-Esta aplicación está en una etapa temprana. Las notas de cada versión indican la validación realizada y las limitaciones pendientes de probar en equipos reales.
+[Privacidad y datos locales](PRIVACY.md) · [Canal técnico de actualización](UPDATE-CHANNEL.md)
 
-Apoyo voluntario: [Invitar un Cafecito](https://cafecito.app/matedetroll).
+Este repositorio contiene distribución y documentación. El código fuente y su historial permanecen privados. No se acumulan binarios en el árbol del repositorio: los paquetes actuales e históricos están en Releases. Los nombres estables de arriba permiten compartir el mismo enlace en cada actualización.
+
+Apoyo voluntario: [🧉Un café o un mate☕](https://cafecito.app/matedetroll).
